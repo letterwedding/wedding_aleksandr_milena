@@ -1,0 +1,151 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Свадебное приглашение Александра и Милены — 21 ноября 2026 года">
+  <title>Александр и Милена — 21 ноября 2026</title>
+  <link rel="icon" href="assets/alexander-milena.jpeg" type="image/jpeg">
+  <link rel="stylesheet" href="style.css?v=20260824-2">
+</head>
+<body>
+  <main class="invitation">
+    <section class="hero" aria-label="Александр и Милена">
+      <img src="assets/alexander-milena.jpeg" alt="Александр и Милена" width="832" height="1248">
+    </section>
+
+    <section class="intro paper-section">
+      <h1 class="display-title" aria-label="Our Wedding Day">
+        <span>Our</span>
+        <span>Wedding</span>
+        <span>Day</span>
+      </h1>
+      <p>Этот день станет началом нашей<br>семейной истории. Мы будем<br>счастливы, если вы проведёте<br>этот день вместе с нами.</p>
+      <p class="date"><strong>21 ноября</strong><span>2026 года</span></p>
+    </section>
+
+    <section class="location brown-arch" aria-labelledby="location-title">
+      <h2 id="location-title" class="script-heading light">Локация</h2>
+      <div class="location-part">
+        <p>Праздничный вечер<br>пройдёт в банкетном зале<br><strong>Malina Rose</strong><br><span>Кизанская улица, 8</span></p>
+        <a class="button button-light" href="https://yandex.ru/maps/?text=Malina%20Rose%2C%20%D0%9A%D0%B8%D0%B7%D0%B0%D0%BD%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%208" target="_blank" rel="noopener">Открыть на карте</a>
+      </div>
+    </section>
+
+    <figure class="photo venue-photo">
+      <img src="assets/malina-rose.jpeg" alt="Банкетный зал Malina Rose" width="1206" height="1645" loading="lazy">
+    </figure>
+
+    <section class="timing paper-section" aria-labelledby="timing-title">
+      <h2 id="timing-title" class="script-heading">Тайминг</h2>
+      <div class="schedule" aria-label="Расписание свадебного дня">
+        <svg class="timing-line" viewBox="0 0 340 220" fill="none" stroke="rgba(103, 63, 53, 0.15)" stroke-width="0.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false">
+          <path d="M112 20 C155 20 199 18 221 37 C240 54 232 72 213 82 C193 93 161 82 139 96 C117 110 108 136 121 156 C133 174 145 176 124 188"/>
+        </svg>
+        <div class="schedule-item left"><time>17:30</time><p>Сбор гостей</p></div>
+        <div class="schedule-item right"><time>18:00</time><p>Начало банкета</p></div>
+        <div class="schedule-item left last"><time>00:00</time><p>Завершение<br>банкета</p></div>
+      </div>
+      <div class="gift-note">На этот праздник не нужно приносить цветы.<br>Будем благодарны, если свой подарок<br>вы положите в конверт.</div>
+    </section>
+
+    <section class="dress-code paper-section" aria-labelledby="dress-title">
+      <h2 id="dress-title" class="script-heading">Дресс-код</h2>
+      <p>В этот день мы хотим, чтобы каждый из вас чувствовал себя комфортно и свободно, поэтому строгого дресс-кода у нас не будет.</p>
+      <p>Выбирайте образ, в котором вам будет удобно, красиво и в котором вы сможете наслаждаться нашим праздником. Главное — ваше хорошее настроение и желание разделить этот особенный день вместе с нами!</p>
+    </section>
+
+    <section class="wishes brown-capsule" aria-labelledby="wishes-title">
+      <h2 id="wishes-title" class="script-heading light">Пожелание</h2>
+      <p>Дорогие наши гости!</p>
+      <p>Совсем скоро наступит один из самых важных и счастливых дней в нашей жизни, и для нас нет ничего ценнее, чем разделить его именно с вами.</p>
+      <p>Мы хотим, чтобы этот день был наполнен улыбками, искренними эмоциями, тёплыми объятиями и счастливыми моментами. Поэтому просто приходите в хорошем настроении, будьте собой и наслаждайтесь нашим праздником вместе с нами!</p>
+      <p>До скорой встречи!</p>
+    </section>
+
+    <section class="questionnaire paper-section" id="questionnaire" aria-labelledby="questionnaire-title">
+      <h2 id="questionnaire-title" class="script-heading">Анкета гостя</h2>
+      <p>Пожалуйста, подтвердите ваше<br>присутствие и заполните небольшую<br>анкету до 01.11.2026.</p>
+      <a class="button button-brown" href="https://forms.yandex.com/u/6a8bdc69eb61469c1d84bbcc" target="_blank" rel="noopener">Заполнить</a>
+    </section>
+
+    <footer class="final paper-section">
+      <p>Ждём вас, ваши</p>
+      <p class="names">Александр и Милена!</p>
+    </footer>
+  </main>
+  <audio id="background-music" src="assets/wedding-song.mp3?v=20260825-1" preload="auto" autoplay loop playsinline hidden></audio>
+  <script>
+    (() => {
+      const reduceMotion = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      const groups = [
+        ['.display-title span, .intro > p', 'reveal'],
+        ['.location .script-heading, .location-part', 'reveal'],
+        ['.venue-photo', 'reveal-scale'],
+        ['.timing .script-heading, .gift-note', 'reveal'],
+        ['.schedule-item.left', 'reveal-left'],
+        ['.schedule-item.right', 'reveal-right'],
+        ['.dress-code .script-heading, .dress-code > p', 'reveal'],
+        ['.wishes .script-heading, .wishes > p', 'reveal'],
+        ['.questionnaire .script-heading, .questionnaire p, .questionnaire .button', 'reveal'],
+        ['.final > p', 'reveal']
+      ];
+
+      groups.forEach(([selector, effect]) => {
+        document.querySelectorAll(selector).forEach((element, index) => {
+          element.classList.add('reveal', effect);
+          element.style.setProperty('--reveal-delay', `${(index % 3) * 90}ms`);
+        });
+      });
+
+      const timingLine = document.querySelector('.timing-line');
+      if (timingLine) timingLine.classList.add('reveal-line');
+
+      document.documentElement.classList.add('animations-ready');
+      const targets = document.querySelectorAll('.reveal, .reveal-line');
+
+      if (reduceMotion || !('IntersectionObserver' in window)) {
+        targets.forEach(element => element.classList.add('is-visible'));
+        return;
+      }
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add('is-visible');
+          observer.unobserve(entry.target);
+        });
+      }, {
+        threshold: 0.12,
+        rootMargin: '0px 0px -8% 0px'
+      });
+
+      targets.forEach(element => observer.observe(element));
+    })();
+
+    (() => {
+      const music = document.getElementById('background-music');
+      if (!music) return;
+
+      music.volume = 0.45;
+      const interactionEvents = ['pointerdown', 'touchstart', 'keydown'];
+      const removeFallbackListeners = () => {
+        interactionEvents.forEach(eventName => {
+          document.removeEventListener(eventName, startMusic);
+        });
+      };
+      const startMusic = () => {
+        const playback = music.play();
+        if (playback && typeof playback.then === 'function') {
+          playback.then(removeFallbackListeners).catch(() => {});
+        }
+      };
+
+      interactionEvents.forEach(eventName => {
+        document.addEventListener(eventName, startMusic, { passive: true });
+      });
+      startMusic();
+    })();
+  </script>
+</body>
+</html>
